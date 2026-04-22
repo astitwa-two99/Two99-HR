@@ -12,11 +12,11 @@ const attendance = [
 export function DashboardPage() {
   return (
     <div className="space-y-6">
-      <h2 className="font-heading text-2xl">Dashboard</h2>
+      <h2 className="text-2xl font-semibold">Dashboard</h2>
       <div className="grid gap-4 md:grid-cols-4">
         {kpiData.map((kpi) => (
           <div key={kpi.label} className="rounded-xl border border-border bg-card p-4">
-            <p className="text-sm text-slate-300">{kpi.label}</p>
+            <p className="text-sm text-muted-foreground">{kpi.label}</p>
             <p className="text-2xl font-bold">{kpi.value}</p>
           </div>
         ))}
@@ -37,7 +37,7 @@ export function DashboardPage() {
         </div>
         <div className="rounded-xl border border-border bg-card p-4">
           <h3 className="mb-2 font-semibold">Recent Activity</h3>
-          <ul className="space-y-2 text-sm text-slate-300">
+          <ul className="space-y-2 text-sm text-muted-foreground">
             {activity.map((item) => <li key={item}>{item}</li>)}
           </ul>
         </div>
