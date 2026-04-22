@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 29% 14%;
+  --foreground: 0 0% 96%;
+  --card: 218 48% 17%;
+  --primary: 240 27% 14%;
+  --secondary: 219 46% 17%;
+  --surface: 213 72% 22%;
+  --accent: 350 77% 60%;
+  --border: 224 40% 26%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply m-0 min-h-screen bg-background text-foreground font-body;
+}
+
+#root {
+  @apply min-h-screen;
+}
